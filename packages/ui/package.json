@@ -19,7 +19,7 @@
     "tailwind-merge": "^2.6.0"
   },
   "devDependencies": {
-    "@types/react": "^19.0.2",
+    "@types/react": "^19.3.3",
     "typescript": "^5.7.2",
     "vitest": "^2.1.8"
   }
